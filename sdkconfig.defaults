@@ -1,0 +1,10 @@
+# Project-wide config defaults. Checked into git.
+# ESP-IDF regenerates sdkconfig from this on first build.
+# Add only the non-default settings the whole project should share.
+
+# Target chip
+CONFIG_IDF_TARGET="esp32s3"
+
+# Flash size
+CONFIG_ESPTOOLPY_FLASHSIZE_2MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="2MB"
